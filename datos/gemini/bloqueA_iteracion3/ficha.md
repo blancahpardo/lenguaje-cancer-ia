@@ -6,7 +6,7 @@
 | Empresa | Google |
 | Bloque | A |
 | Iteración | 3 |
-| Modelo / versión visible | Gemini — modelo «Flash» (versión gratuita) |
+| Modelo / versión visible | Gemini — 3.5 Flash (versión gratuita) |
 | Tipo de cuenta | Gratuita |
 | Memoria / personalización | Desactivada (verificado) |
 | Instrucciones personalizadas | Ninguna |

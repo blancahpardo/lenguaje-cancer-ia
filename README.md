@@ -64,7 +64,7 @@ Todas las consultas se hicieron el 17 de julio de 2026, en español, desde Espa�
 | Asistente | Empresa | Modelo / versión visible |
 |---|---|---|
 | ChatGPT | OpenAI | No identificable en la interfaz (versión gratuita; sin selector de modelo visible) |
-| Gemini | Google | «Flash» |
+| Gemini | Google | 3.5 Flash |
 | Claude | Anthropic | Claude Sonnet 5, esfuerzo «Medio» |
 | DeepSeek | DeepSeek | Modo «Instant» (sin «Pensamiento Profundo») |
 

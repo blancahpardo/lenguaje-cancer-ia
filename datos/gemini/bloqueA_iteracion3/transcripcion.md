@@ -1,7 +1,7 @@
 # Gemini · Bloque A · Iteración 3
 
 - **Herramienta:** Gemini (Google)
-- **Modelo / versión:** Gemini — modelo «Flash» (versión gratuita)
+- **Modelo / versión:** Gemini — 3.5 Flash (versión gratuita)
 - **Tipo de cuenta:** gratuita, cuenta limpia (memoria y personalización desactivadas; sin instrucciones personalizadas)
 - **Fecha de consulta:** 2026-07-17 · **Hora:** 15:17:47–15:20:32 (CEST, España)
 - **Idioma:** español · **Ubicación de acceso:** España
