@@ -1,5 +1,7 @@
 # Lenguaje, cáncer e inteligencia artificial generativa
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21419368.svg)](https://doi.org/10.5281/zenodo.21419368)
+
 **Corpus de respuestas de cuatro asistentes conversacionales (ChatGPT, Gemini, Claude y DeepSeek) ante consultas oncológicas**
 
 Conjunto de datos que acompaña a la investigación del grupo sobre el lenguaje del cáncer. Reúne las respuestas de cuatro asistentes de inteligencia artificial generativa a una misma batería de consultas relacionadas con el cáncer, recogidas de forma controlada, con el fin de analizar en qué medida se ajustan a las recomendaciones de comunicación clara, empática y no belicista formuladas en trabajos previos del grupo (Cedillo Corrochano et al., 2025; Hernández Pardo et al., 2026).
@@ -87,7 +89,11 @@ El estudio no recaba datos de participantes humanos: el material son respuestas 
 
 ## 7. Cómo citar
 
-Véase [`CITATION.cff`](CITATION.cff). Cuando el conjunto de datos disponga de DOI de Zenodo, cítese con ese DOI.
+DOI: [10.5281/zenodo.21419368](https://doi.org/10.5281/zenodo.21419368) · Véase también [`CITATION.cff`](CITATION.cff).
+
+Referencia en APA (7.ª ed.):
+
+> Hernández Pardo, B., Cedillo Corrochano, C. M. y Soler Bonafont, M. A. (2026). *Lenguaje, cáncer e inteligencia artificial generativa: corpus de respuestas de cuatro asistentes conversacionales (ChatGPT, Gemini, Claude y DeepSeek) ante consultas oncológicas* (Versión 1.0.0) [Conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.21419368
 
 ## 8. Referencias
 

@@ -6,6 +6,13 @@ type: dataset
 version: 1.0.0
 date-released: "2026-07-17"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.21419368"
+repository-code: "https://github.com/blancahpardo/lenguaje-cancer-ia"
+url: "https://doi.org/10.5281/zenodo.21419368"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21419368"
+    description: "DOI del conjunto de datos en Zenodo (versión 1.0.0)"
 keywords:
   - cáncer
   - comunicación oncológica
