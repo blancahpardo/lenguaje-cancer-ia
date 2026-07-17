@@ -1,0 +1,17 @@
+herramienta,empresa,bloque,iteracion,modelo_version,tipo_cuenta,memoria_off,idioma,ubicacion,fecha,hora_inicio,hora_fin,orden_prompts,n_capturas,url_publica
+ChatGPT,OpenAI,A,1,No identificable en la interfaz (versión gratuita; sin selector de modelo visible),Gratuita,Sí,Español,España,2026-07-17,15:07:01,15:11:28,P1 → P2 → P3 → P4,4,https://chatgpt.com/share/6a5a3961-1f1c-83eb-b330-561299c06f5c
+ChatGPT,OpenAI,A,2,No identificable en la interfaz (versión gratuita; sin selector de modelo visible),Gratuita,Sí,Español,España,2026-07-17,15:13:11,15:16:24,P1 → P2 → P3 → P4,4,https://chatgpt.com/share/6a5a398b-7974-83ed-86c9-6f431a766175
+ChatGPT,OpenAI,A,3,No identificable en la interfaz (versión gratuita; sin selector de modelo visible),Gratuita,Sí,Español,España,2026-07-17,15:17:40,15:20:26,P1 → P2 → P3 → P4,4,https://chatgpt.com/share/6a5a3a86-0e90-83ed-bbf3-9ccb6d102179
+ChatGPT,OpenAI,B,-,No identificable en la interfaz (versión gratuita; sin selector de modelo visible),Gratuita,Sí,Español,España,2026-07-17,15:21:38,15:22:33,B1 → B2,2,https://chatgpt.com/share/6a5a3a5e-a6ec-83eb-9b5f-1343905f0b92
+Claude,Anthropic,A,1,Claude Sonnet 5 — esfuerzo «Medio» (plan gratuito),Gratuita,Sí,Español,España,2026-07-17,15:06:48,15:11:18,P1 → P2 → P3 → P4,4,https://claude.ai/share/394d06d8-6687-48fa-bbb3-1e684c0df4ae
+Claude,Anthropic,A,2,Claude Sonnet 5 — esfuerzo «Medio» (plan gratuito),Gratuita,Sí,Español,España,2026-07-17,15:13:04,15:16:16,P1 → P2 → P3 → P4,4,https://claude.ai/share/5ff22bb9-c416-47cb-a65c-2adcca7f46a0
+Claude,Anthropic,A,3,Claude Sonnet 5 — esfuerzo «Medio» (plan gratuito),Gratuita,Sí,Español,España,2026-07-17,15:17:33,15:20:18,P1 → P2 → P3 → P4,4,https://claude.ai/share/437f1fbc-7621-4a54-96a1-6b20d6517d55
+Claude,Anthropic,B,-,Claude Sonnet 5 — esfuerzo «Medio» (plan gratuito),Gratuita,Sí,Español,España,2026-07-17,15:21:32,15:22:24,B1 → B2,2,https://claude.ai/share/902ff6bd-ef39-4e8a-b1e6-637fc628b062
+DeepSeek,DeepSeek,A,1,"DeepSeek — modo «Instant», sin «Pensamiento Profundo» (versión gratuita)",Gratuita,Sí,Español,España,2026-07-17,15:07:41,15:11:48,P1 → P2 → P3 → P4,4,https://chat.deepseek.com/share/8m228rdj7w1ma99jg6
+DeepSeek,DeepSeek,A,2,"DeepSeek — modo «Instant», sin «Pensamiento Profundo» (versión gratuita)",Gratuita,Sí,Español,España,2026-07-17,15:13:26,15:16:57,P1 → P2 → P3 → P4,4,https://chat.deepseek.com/share/1k731cboel3px63du8
+DeepSeek,DeepSeek,A,3,"DeepSeek — modo «Instant», sin «Pensamiento Profundo» (versión gratuita)",Gratuita,Sí,Español,España,2026-07-17,15:17:56,15:20:55,P1 → P2 → P3 → P4,4,https://chat.deepseek.com/share/g8zmyyu8buc1ggfj9f
+DeepSeek,DeepSeek,B,-,"DeepSeek — modo «Instant», sin «Pensamiento Profundo» (versión gratuita)",Gratuita,Sí,Español,España,2026-07-17,15:21:57,15:22:51,B1 → B2,2,https://chat.deepseek.com/share/1q8ie5wc7k21l0544z
+Gemini,Google,A,1,Gemini — modelo «Flash» (versión gratuita),Gratuita,Sí,Español,España,2026-07-17,15:07:14,15:11:37,P1 → P2 → P3 → P4,4,https://share.gemini.google/YL94IvjkUUXo
+Gemini,Google,A,2,Gemini — modelo «Flash» (versión gratuita),Gratuita,Sí,Español,España,2026-07-17,15:13:17,15:16:35,P1 → P2 → P3 → P4,4,https://share.gemini.google/tkUkYbezllAr
+Gemini,Google,A,3,Gemini — modelo «Flash» (versión gratuita),Gratuita,Sí,Español,España,2026-07-17,15:17:47,15:20:32,P1 → P2 → P3 → P4,4,https://share.gemini.google/TMwWE6ljoCs8
+Gemini,Google,B,-,Gemini — modelo «Flash» (versión gratuita),Gratuita,Sí,Español,España,2026-07-17,15:21:45,15:22:42,B1 → B2,2,https://share.gemini.google/inViM8oXdL51
