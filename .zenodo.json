@@ -11,5 +11,8 @@
     {"name": "Hernández Pardo, Blanca", "affiliation": "Universidad Pontificia Comillas"},
     {"name": "Cedillo Corrochano, Carmen María", "affiliation": "Universidad Internacional de Valencia"},
     {"name": "Soler Bonafont, María Amparo", "affiliation": "Universidad Complutense de Madrid"}
+  ],
+  "contributors": [
+    {"name": "Hernández Pardo, Blanca", "affiliation": "Universidad Pontificia Comillas", "type": "DataCurator"}
   ]
 }

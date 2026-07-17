@@ -5,6 +5,7 @@
 Conjunto de datos que acompaña a la investigación del grupo sobre el lenguaje del cáncer. Reúne las respuestas de cuatro asistentes de inteligencia artificial generativa a una misma batería de consultas relacionadas con el cáncer, recogidas de forma controlada, con el fin de analizar en qué medida se ajustan a las recomendaciones de comunicación clara, empática y no belicista formuladas en trabajos previos del grupo (Cedillo Corrochano et al., 2025; Hernández Pardo et al., 2026).
 
 - **Autoría:** Blanca Hernández Pardo, Carmen María Cedillo Corrochano y María Amparo Soler Bonafont
+- **Recogida y curación de datos:** Blanca Hernández Pardo
 - **Fecha de recogida:** 17 de julio de 2026
 - **Idioma de las consultas:** español · **Ubicación de acceso:** España
 - **Licencia:** CC BY 4.0 (véase [`LICENSE`](LICENSE))
