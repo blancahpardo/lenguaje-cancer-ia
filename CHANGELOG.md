@@ -2,6 +2,10 @@
 
 Este proyecto sigue un versionado de tipo [Versionado Semántico](https://semver.org/lang/es/).
 
+## [1.1.1] — 2026-07-22
+### Cambiado
+- La codificación de `analisis/Libro_de_codigos_codificado.xlsx` queda **revisada y validada por las tres autoras** (Hernández Pardo, Cedillo Corrochano y Soler Bonafont). Se retira la advertencia de «primera pasada pendiente de validación» del README, la pestaña Léame del Excel y los metadatos.
+
 ## [1.1.0] — 2026-07-22
 ### Cambiado
 - Título del repositorio y de los metadatos (README, CITATION.cff, .zenodo.json) diferenciado del título del artículo asociado, para que ambas salidas (artículo y conjunto de datos) se identifiquen como aportaciones distintas.

@@ -1,11 +1,11 @@
 {
   "title": "Corpus de respuestas de asistentes conversacionales de IA a consultas oncológicas: protocolo de recogida y materiales de codificación",
-  "description": "Corpus de respuestas de cuatro asistentes de IA generativa (ChatGPT, Gemini, Claude y DeepSeek) a una batería controlada de consultas relacionadas con el cáncer, recogidas en cuentas limpias y gratuitas el 17 de julio de 2026, en español y desde España. Incluye transcripciones normalizadas y verbatim, capturas de pantalla con fecha y hora, fichas de condiciones por recogida, la metodología y el protocolo de recogida, la plantilla de análisis vacía como instrumento reutilizable, y (desde la v1.1.0) la misma plantilla aplicada de forma completa a las 16 conversaciones del corpus. Nota: la codificación es una primera pasada, pendiente de revisión y validación por las tres autoras.",
+  "description": "Corpus de respuestas de cuatro asistentes de IA generativa (ChatGPT, Gemini, Claude y DeepSeek) a una batería controlada de consultas relacionadas con el cáncer, recogidas en cuentas limpias y gratuitas el 17 de julio de 2026, en español y desde España. Incluye transcripciones normalizadas y verbatim, capturas de pantalla con fecha y hora, fichas de condiciones por recogida, la metodología y el protocolo de recogida, la plantilla de análisis vacía como instrumento reutilizable, y (desde la v1.1.0) la misma plantilla aplicada de forma completa a las 16 conversaciones del corpus. La codificación ha sido revisada y validada por las tres autoras (22 de julio de 2026).",
   "upload_type": "dataset",
   "language": "spa",
   "access_right": "open",
   "license": "cc-by-4.0",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "keywords": [
     "cáncer",
     "comunicación oncológica",

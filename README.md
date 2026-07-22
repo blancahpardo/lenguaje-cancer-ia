@@ -11,7 +11,7 @@ Conjunto de datos que acompaña a la investigación del grupo sobre el lenguaje 
 - **Fecha de recogida:** 17 de julio de 2026
 - **Idioma de las consultas:** español · **Ubicación de acceso:** España
 - **Licencia:** CC BY 4.0 (véase [`LICENSE`](LICENSE))
-- **Versión:** 1.1.0
+- **Versión:** 1.1.1
 
 ---
 
@@ -34,7 +34,7 @@ lenguaje-cancer-ia/
 │   └── Libro_de_codigos_analisis.xlsx  · plantilla de análisis (vacía, instrumento reutilizable)
 ├── analisis/
 │   └── Libro_de_codigos_codificado.xlsx  · plantilla aplicada a las 16 conversaciones (codificación completa)
-│       (primera pasada de codificación; pendiente de revisión y validación por las tres autoras)
+│       (revisado y validado por las tres autoras — 22 de julio de 2026)
 └── datos/
     ├── condiciones_de_recogida.csv     · tabla-resumen de las 16 recogidas
     ├── chatgpt/  · claude/  · gemini/  · deepseek/
