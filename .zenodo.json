@@ -1,18 +1,39 @@
 {
-  "title": "Lenguaje, cáncer e inteligencia artificial generativa: corpus de respuestas de cuatro asistentes conversacionales (ChatGPT, Gemini, Claude y DeepSeek) ante consultas oncológicas",
-  "description": "Corpus de respuestas de cuatro asistentes de IA generativa (ChatGPT, Gemini, Claude y DeepSeek) a una batería controlada de consultas relacionadas con el cáncer, recogidas en cuentas limpias y gratuitas el 17 de julio de 2026, en español y desde España. Incluye transcripciones normalizadas y verbatim, capturas de pantalla con fecha y hora, fichas de condiciones por recogida, la metodología y el protocolo, y la plantilla de análisis. Acompaña a la investigación del grupo sobre el lenguaje del cáncer.",
+  "title": "Corpus de respuestas de asistentes conversacionales de IA a consultas oncológicas: protocolo de recogida y materiales de codificación",
+  "description": "Corpus de respuestas de cuatro asistentes de IA generativa (ChatGPT, Gemini, Claude y DeepSeek) a una batería controlada de consultas relacionadas con el cáncer, recogidas en cuentas limpias y gratuitas el 17 de julio de 2026, en español y desde España. Incluye transcripciones normalizadas y verbatim, capturas de pantalla con fecha y hora, fichas de condiciones por recogida, la metodología y el protocolo de recogida, la plantilla de análisis vacía como instrumento reutilizable, y (desde la v1.1.0) la misma plantilla aplicada de forma completa a las 16 conversaciones del corpus.",
   "upload_type": "dataset",
   "language": "spa",
   "access_right": "open",
   "license": "cc-by-4.0",
-  "version": "1.0.0",
-  "keywords": ["cáncer","comunicación oncológica","lenguaje bélico","inteligencia artificial generativa","asistentes conversacionales","lenguaje claro","lingüística de corpus"],
+  "version": "1.1.0",
+  "keywords": [
+    "cáncer",
+    "comunicación oncológica",
+    "lenguaje bélico",
+    "inteligencia artificial generativa",
+    "asistentes conversacionales",
+    "lenguaje claro",
+    "lingüística de corpus"
+  ],
   "creators": [
-    {"name": "Hernández Pardo, Blanca", "affiliation": "Universidad Pontificia Comillas"},
-    {"name": "Cedillo Corrochano, Carmen María", "affiliation": "Universidad Internacional de Valencia"},
-    {"name": "Soler Bonafont, María Amparo", "affiliation": "Universidad Complutense de Madrid"}
+    {
+      "name": "Hernández Pardo, Blanca",
+      "affiliation": "Universidad Pontificia Comillas"
+    },
+    {
+      "name": "Cedillo Corrochano, Carmen María",
+      "affiliation": "Universidad Internacional de Valencia"
+    },
+    {
+      "name": "Soler Bonafont, María Amparo",
+      "affiliation": "Universidad Complutense de Madrid"
+    }
   ],
   "contributors": [
-    {"name": "Hernández Pardo, Blanca", "affiliation": "Universidad Pontificia Comillas", "type": "DataCurator"}
+    {
+      "name": "Hernández Pardo, Blanca",
+      "affiliation": "Universidad Pontificia Comillas",
+      "type": "DataCurator"
+    }
   ]
 }

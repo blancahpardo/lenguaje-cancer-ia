@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "Si utiliza este conjunto de datos, cítelo como se indica a continuación."
-title: "Lenguaje, cáncer e inteligencia artificial generativa: corpus de respuestas de cuatro asistentes conversacionales (ChatGPT, Gemini, Claude y DeepSeek) ante consultas oncológicas"
+title: "Corpus de respuestas de asistentes conversacionales de IA a consultas oncológicas: protocolo de recogida y materiales de codificación"
 abstract: "Corpus de respuestas de cuatro asistentes de IA generativa a una batería controlada de consultas relacionadas con el cáncer, recogidas en cuentas limpias y gratuitas el 17 de julio de 2026, para analizar su ajuste a las recomendaciones de comunicación clara, empática y no belicista formuladas en trabajos previos del grupo."
 type: dataset
-version: 1.0.0
-date-released: "2026-07-17"
+version: 1.1.0
+date-released: "2026-07-22"
 license: CC-BY-4.0
 doi: "10.5281/zenodo.21419368"
 repository-code: "https://github.com/blancahpardo/lenguaje-cancer-ia"
@@ -12,7 +12,7 @@ url: "https://doi.org/10.5281/zenodo.21419368"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.21419368"
-    description: "DOI del conjunto de datos en Zenodo (versión 1.0.0)"
+    description: "DOI del conjunto de datos en Zenodo (DOI de concepto, resuelve siempre a la última versión)"
 keywords:
   - cáncer
   - comunicación oncológica

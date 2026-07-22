@@ -1,8 +1,8 @@
-# Lenguaje, cáncer e inteligencia artificial generativa
+# Corpus de respuestas de asistentes conversacionales de IA a consultas oncológicas
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21419368.svg)](https://doi.org/10.5281/zenodo.21419368)
 
-**Corpus de respuestas de cuatro asistentes conversacionales (ChatGPT, Gemini, Claude y DeepSeek) ante consultas oncológicas**
+**Protocolo de recogida y materiales de codificación**
 
 Conjunto de datos que acompaña a la investigación del grupo sobre el lenguaje del cáncer. Reúne las respuestas de cuatro asistentes de inteligencia artificial generativa a una misma batería de consultas relacionadas con el cáncer, recogidas de forma controlada, con el fin de analizar en qué medida se ajustan a las recomendaciones de comunicación clara, empática y no belicista formuladas en trabajos previos del grupo (Cedillo Corrochano et al., 2025; Hernández Pardo et al., 2026).
 
@@ -11,7 +11,7 @@ Conjunto de datos que acompaña a la investigación del grupo sobre el lenguaje 
 - **Fecha de recogida:** 17 de julio de 2026
 - **Idioma de las consultas:** español · **Ubicación de acceso:** España
 - **Licencia:** CC BY 4.0 (véase [`LICENSE`](LICENSE))
-- **Versión:** 1.0.0
+- **Versión:** 1.1.0
 
 ---
 
@@ -31,7 +31,9 @@ lenguaje-cancer-ia/
 │   ├── Protocolo_recogida.pdf· protocolo paso a paso de la recogida
 │   └── diccionario_de_datos.md
 ├── instrumentos/
-│   └── Libro_de_codigos_analisis.xlsx  · plantilla de análisis (vacía)
+│   └── Libro_de_codigos_analisis.xlsx  · plantilla de análisis (vacía, instrumento reutilizable)
+├── analisis/
+│   └── Libro_de_codigos_codificado.xlsx  · plantilla aplicada a las 16 conversaciones (codificación completa)
 └── datos/
     ├── condiciones_de_recogida.csv     · tabla-resumen de las 16 recogidas
     ├── chatgpt/  · claude/  · gemini/  · deepseek/

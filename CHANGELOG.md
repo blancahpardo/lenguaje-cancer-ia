@@ -2,6 +2,12 @@
 
 Este proyecto sigue un versionado de tipo [Versionado Semántico](https://semver.org/lang/es/).
 
+## [1.1.0] — 2026-07-22
+### Cambiado
+- Título del repositorio y de los metadatos (README, CITATION.cff, .zenodo.json) diferenciado del título del artículo asociado, para que ambas salidas (artículo y conjunto de datos) se identifiquen como aportaciones distintas.
+### Añadido
+- `analisis/Libro_de_codigos_codificado.xlsx`: el libro de códigos con la codificación completa de las 16 conversaciones (lenguaje bélico, adherencia a las 20 recomendaciones, dimensiones de análisis y verificación de fuentes). Se mantiene `instrumentos/Libro_de_codigos_analisis.xlsx` vacío como instrumento reutilizable.
+
 ## [1.0.0] — 2026-07-17
 ### Añadido
 - Recogida inicial: 16 conversaciones (4 asistentes × 3 iteraciones del bloque A + 1 consulta dirigida).
