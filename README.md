@@ -34,6 +34,7 @@ lenguaje-cancer-ia/
 │   └── Libro_de_codigos_analisis.xlsx  · plantilla de análisis (vacía, instrumento reutilizable)
 ├── analisis/
 │   └── Libro_de_codigos_codificado.xlsx  · plantilla aplicada a las 16 conversaciones (codificación completa)
+│       (primera pasada de codificación; pendiente de revisión y validación por las tres autoras)
 └── datos/
     ├── condiciones_de_recogida.csv     · tabla-resumen de las 16 recogidas
     ├── chatgpt/  · claude/  · gemini/  · deepseek/
