@@ -1,6 +1,6 @@
 # Corpus de respuestas de asistentes conversacionales de IA a consultas oncológicas
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21419368.svg)](https://doi.org/10.5281/zenodo.21419368)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21419368.svg)](https://doi.org/10.5281/zenodo.21419368)]
 
 **Protocolo de recogida y materiales de codificación**
 
