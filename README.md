@@ -84,7 +84,7 @@ Cada conversación se conserva además como enlace público en la cabecera de su
 
 ## 5. Análisis
 
-El análisis cualitativo se apoya en la plantilla [`instrumentos/Libro_de_codigos_analisis.xlsx`](instrumentos/Libro_de_codigos_analisis.xlsx), que aquí se incluye **vacía**, como instrumento reproducible. Contempla siete dimensiones (lenguaje bélico, accesibilidad, empatía y acompañamiento, tecnicismo, fiabilidad e invenciones, sesgo y orientabilidad, y detección de guías) y el contraste de cada respuesta con las veinte recomendaciones del grupo. Los resultados codificados se publicarán en una versión posterior de este conjunto de datos.
+El análisis cualitativo se apoya en la plantilla [`instrumentos/Libro_de_codigos_analisis.xlsx`](instrumentos/Libro_de_codigos_analisis.xlsx), que aquí se incluye **vacía**, como instrumento reproducible. Contempla siete dimensiones (lenguaje bélico, accesibilidad, empatía y acompañamiento, tecnicismo, fiabilidad e invenciones, sesgo y orientabilidad, y detección de guías) y el contraste de cada respuesta con las veinte recomendaciones del grupo. La misma plantilla, aplicada de forma completa a las 16 conversaciones, está en [`analisis/Libro_de_codigos_codificado.xlsx`](analisis/Libro_de_codigos_codificado.xlsx); su codificación ha sido revisada y validada por las tres autoras.
 
 ## 6. Consideraciones éticas y de transparencia
 
@@ -92,11 +92,11 @@ El estudio no recaba datos de participantes humanos: el material son respuestas 
 
 ## 7. Cómo citar
 
-DOI: [10.5281/zenodo.21419368](https://doi.org/10.5281/zenodo.21419368) · Véase también [`CITATION.cff`](CITATION.cff).
+DOI de concepto, que lleva siempre a la última versión: [10.5281/zenodo.21419368](https://doi.org/10.5281/zenodo.21419368) · DOI de la versión 1.1.1: [10.5281/zenodo.21499781](https://doi.org/10.5281/zenodo.21499781) · Véase también [`CITATION.cff`](CITATION.cff).
 
 Referencia en APA (7.ª ed.):
 
-> Hernández Pardo, B., Cedillo Corrochano, C. M. y Soler Bonafont, M. A. (2026). *Lenguaje, cáncer e inteligencia artificial generativa: corpus de respuestas de cuatro asistentes conversacionales (ChatGPT, Gemini, Claude y DeepSeek) ante consultas oncológicas* (Versión 1.0.0) [Conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.21419368
+> Hernández Pardo, B., Cedillo Corrochano, C. M. y Soler Bonafont, M. A. (2026). *Corpus de respuestas de asistentes conversacionales de IA a consultas oncológicas: protocolo de recogida y materiales de codificación* (Versión 1.1.1) [Conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.21499781
 
 ## 8. Referencias
 

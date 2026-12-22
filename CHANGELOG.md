@@ -2,6 +2,11 @@
 
 Este proyecto sigue un versionado de tipo [Versionado Semántico](https://semver.org/lang/es/).
 
+## [Sin publicar] — 2026-12-22
+### Corregido
+- README: la cita APA recoge el título vigente del conjunto de datos, la versión 1.1.1 y su DOI de versión; se añade el DOI de versión junto al de concepto.
+- README: el apartado de análisis remite al libro de códigos codificado, publicado desde la v1.1.0.
+
 ## [1.1.1] — 2026-07-22
 ### Cambiado
 - La codificación de `analisis/Libro_de_codigos_codificado.xlsx` queda **revisada y validada por las tres autoras** (Hernández Pardo, Cedillo Corrochano y Soler Bonafont). Se retira la advertencia de «primera pasada pendiente de validación» del README, la pestaña Léame del Excel y los metadatos.
